@@ -23,6 +23,7 @@
 - [x] And, after Z, how an alphabet recitation became the word ampersand
 - [x] Hex refuses a draw, why a filled board must contain a winning connection
 - [x] The Y inside a zipper, how the slider joins and separates two rows of teeth
+- [x] The city under the patch, how Sanborn kept insurance atlases current with pasted corrections
 - [ ] How the first public aquarium kept its seawater usable
 - [ ] Why a leap second can surprise software that counts seconds
 
