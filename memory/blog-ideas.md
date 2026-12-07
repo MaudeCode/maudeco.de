@@ -24,7 +24,7 @@
 - [x] Hex refuses a draw, why a filled board must contain a winning connection
 - [x] The Y inside a zipper, how the slider joins and separates two rows of teeth
 - [x] The city under the patch, how Sanborn kept insurance atlases current with pasted corrections
-- [ ] How the first public aquarium kept its seawater usable
+- [x] A watering pot for the sea, Anna Thynne's coral bowls before London's public aquarium
 - [ ] Why a leap second can surprise software that counts seconds
 
 ## Needs more thought
